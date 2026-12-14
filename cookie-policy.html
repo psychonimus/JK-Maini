@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Policy</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/x-icon" href="./assets/images/favicon_io (1)/android-chrome-512x512.png">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <style>
+              
+        h4 {
+          color: var(--primary);
+        }
+        ul {
+          padding-left: 1.5rem;
+        }
+        a {
+          color: #0d6efd;
+          text-decoration: underline;
+        }
+      </style>
+</head>
+
+<body>
+
+
+    <nav id="navbar" class="navbar navbar-expand-lg bg-transparent fixed-top flex-column">
+        <div class="container-fluid container-lg d-flex justify-content-between">
+            <div class="meta-header-left">
+                <ul class="navbar-nav-left" style="list-style: none;">
+                    <li class="nav-item ms-2">
+                        <a class="nav-link active" aria-current="page" href="https://jkmaini.com/" data-bs-toggle="tooltip"
+                            data-bs-placement="bottom" title="JK Maini Group">
+                            JK Maini Group</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="nav-link" aria-current="page" href="https://auto.jkmaini.com/"
+                            data-bs-toggle="tooltip" data-bs-placement="bottom"
+                            title="JK Maini Precision Technology Ltd.">
+                            Precision Engineering (JKMPTL)</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="nav-link" aria-current="page" href="https://aero.jkmaini.com/"
+                            data-bs-toggle="tooltip" data-bs-placement="bottom" title="JK Maini Global Aerospace Ltd.">
+                            Aerospace & Defence (JKMGAL)</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="nav-link" aria-current="page" href="https://jksuperdrive.com/"
+                            data-bs-toggle="tooltip" data-bs-placement="bottom" title="JK Superdrive">
+                            Tools & Hardware (JK Superdrive)</a>
+                    </li>
+
+
+                </ul>
+            </div>
+            <div class="meta-header-right">
+                <ul class="navbar-nav-right d-none d-md-flex" style="list-style: none;">
+                    <li class="nav-item dropdown ms-2">
+                        <a class="nav-link dropdown-toggle" href="#" id="careersDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Careers
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="careersDropdown">
+                            <li><a class="dropdown-item" target="_blank"
+                                    href="https://auto.jkmaini.com/careers.html">Automobile</a></li>
+                            <li><a class="dropdown-item" target="_blank"
+                                    href="https://aero.jkmaini.com/careers.html">Aerospace</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item ms-2 ">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="container-fluid container-lg">
+            <a class="navbar-brand" href="index.html"><img style="width: 350px;" class="img-fluid"
+                    src="./assets/images/jk-maini-logo.svg" alt="JK Maini Precision Technology Logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-md-2">
+                    <li class="nav-item active has-mega-menu">
+                        <a class="nav-link d-flex justify-content-between" href="./about.html"
+                            onclick="toggleMegaMenu(event)">
+                            Company
+                            <span class="d-lg-none">+</span>
+                        </a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-content">
+                                <div class="mega-menu-column d-none d-lg-block">
+                                    <h4 onclick="toggleAccordion(this)">Company</h4>
+
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h4 onclick="toggleAccordion(this)">About Us</h4>
+                                    <ul>
+                                        <li><a href="about.html#raymond-group">Raymond Group</a></li>
+                                        <li><a href="about.html#about-jk-maini">About US</a></li>
+                                        <li><a href="about.html#vmv">Vision Mission & Values</a></li>
+                                        <li><a href="about.html#global-presence">Global Footprints</a></li>
+                                    </ul>
+                                </div>
+
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item has-mega-menu">
+
+                        <a class="nav-link d-flex justify-content-between" href="#"
+                            onclick="toggleMegaMenu(event)">Businesses
+                            <span class="d-lg-none">+</span>
+                        </a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-content">
+                                <div class="mega-menu-column d-none d-lg-block">
+                                    <h4 onclick="toggleAccordion(this)">Businesses</h4>
+
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h4 onclick="toggleAccordion(this)">Business Verticals</h4>
+                                    <ul>
+                                        <li><a href="automotive-industrial-&-beyond.html">Automotive, Industrial &
+                                                Beyond</a></li>
+                                        <li><a href="toolsAndHardware.html">Tools & Hardware</a></li>
+                                        <li><a href="aerospace.html">Aerospace & Defence</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item has-mega-menu">
+                        <a class="nav-link d-flex justify-content-between" href="#" onclick="toggleMegaMenu(event)">
+                            Beyond Business
+                            <span class="d-lg-none">+</span>
+                        </a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-content">
+                                <div class="mega-menu-column d-none d-lg-block">
+                                    <h4 onclick="toggleAccordion(this)">Beyond Business</h4>
+
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h4 onclick="toggleAccordion(this)">JKMPTL</h4>
+                                    <ul>
+                                        <li><a href="sustainability.html">Sustainability, Certifications & Governance</a></li>
+                                        <li><a href="awards.html">Awards</a></li>
+                                        <li><a href="csr.html">CSR</a></li>
+                                        <li><a href="events.html">News & Events</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h4 onclick="toggleAccordion(this)">JKMGAL</h4>
+                                    <ul>
+                                        <li><a href="sustainabilityJKMGAL.html">Sustainability & ESG</a></li>
+                                        <li><a href="csrJKMGAL.html">CSR & Impact</a></li>
+                                        <li><a href="eventsJKMGAL.html">News & Events</a></li>
+                                        <li><a href="awardsJKMGAL.html">Awards</a></li>
+                                    </ul>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item has-mega-menu">
+                    <li><a class="nav-link" href="investor-relation.html">Investor Relation</a></li>
+                    </li>
+
+                </ul>
+                <ul class="navbar-nav ms-md-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" onclick="openPopup()" href="javascript:void(0)">
+                            <button class="enq-btn d-flex gap-2 align-items-center"><lord-icon
+                                    src="https://cdn.lordicon.com/fpvaxfly.json" trigger="loop" colors="primary:#ffffff"
+                                    style="width:20px;height:20px">
+                                </lord-icon> Enquiry </button>
+                        </a>
+                    </li>
+                    <li class="nav-item icon-content my-auto">
+                        <a  data-social="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/company/ring-plus-aqua-ltd./" data-bs-toggle="tooltip" title="JKMPTL">
+                            <div class="filled"></div>
+                            <svg xml:space="preserve" viewBox="0 0 16 16" class="bi bi-linkedin" fill="currentColor"
+                                height="16" width="16" xmlns="http://www.w3.org/2000/svg">
+                                <path fill="currentColor"
+                                    d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z">
+                                </path>
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li class="nav-item icon-content my-auto">
+                        <a  data-social="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/company/mainiprecisionproducts/" data-bs-toggle="tooltip" title="JKMGAL">
+                            <div class="filled"></div>
+                            <svg xml:space="preserve" viewBox="0 0 16 16" class="bi bi-linkedin" fill="currentColor"
+                                height="16" width="16" xmlns="http://www.w3.org/2000/svg">
+                                <path fill="currentColor"
+                                    d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z">
+                                </path>
+                            </svg>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="cookie-policy" style="margin-top: 11rem;">
+        <div class="container my-5">
+            <h1 class="fw-bold mb-3">Cookie Notice</h1>
+            <p class="text-muted">Last Updated On: _______ 2026</p>
+
+            <hr class="mb-4">
+
+            <h4 class="mt-5 fw-semibold">1. Introduction</h4>
+            <p>This notice has been prepared to provide our website visitors with clear information about the technologies used on our website, and how you can make informed choices about how to manage cookies and share information with us.</p>
+            <p>At JK Maini Group and its affiliated companies (“the Company”), we understand and respect your privacy concerns and greatly value our relationship with you. We use technology to gather information that assists us in improving your experience and refining our products and services. This notice details the nature and purpose of the cookies we employ on this website.</p>
+            <p>Cookies enable us to recognize you, your browsing device, and your interactions with this website. It helps us understand your preferences, enhancing your browsing experience and delivering essential services. These cookies are stored locally on your device's hard drive.</p>
+            <p>We will only utilize cookies if you consent by selecting "Accept" as indicated. You also have the option to manage individual cookie preferences through the cookie consent banner.</p>
+
+            <h4 class="mt-5 fw-semibold">2. What are cookies?</h4>
+            <p>Cookies are small data files placed on your computer or mobile device's hard drive when you visit a website. They are widely used to perform various functions, such as allowing you to navigate between pages efficiently, remembering your preferences, and generally improving your browsing experience. When you visit this website, we deploy these cookies to provide an online service more suited to the device you connect from, for administrative purposes, and to enhance your online experience by keeping track of your behavior within the website.</p>
+            <p>‘Session cookies’ are automatically deleted once you leave this website. We collect information about your use of the website, as well as information about the device or browser you use to access it.</p>
+
+            <h4 class="mt-5 fw-semibold">3. Why do we use cookies?</h4>
+            <ul>
+                <li><strong>To improve website functionality:</strong> Cookies help websites to remember user preferences, such as language settings, font size, and other display preferences, so users don’t have to re-enter them every time they visit the website.</li>
+                <li><strong>To enhance user experience:</strong> Cookies enable a website to provide personalized content, recommendations, and advertisements based on the user’s past browsing patterns and interests.</li>
+                <li><strong>Gathering Analytics data:</strong> Cookies collect information about how users interact with the website, such as which page they visit often, how long they stay on the website, and whether they encounter any errors. This data helps website owners to improve the performance and usability of their sites.</li>
+            </ul>
+
+            <h4 class="mt-5 fw-semibold">4. What type of cookies does this website use?</h4>
+            <p>We use a limited number of cookies for several reasons, as listed in this cookie notice. It allows us to enrich your experience by remembering your online behavior while using this website and to improve the effectiveness of ads and services. It also helps in navigating you from one webpage to the other without undue delay. We classify our cookies as:</p>
+            <ol>
+                <li><strong>Strictly Necessary / Essential cookies</strong> - These cookies are essential, as they ensure your security and privacy when you use this website, as well as enable you to move around this website and use its features securely. Without these cookies, certain services on a website cannot be made possible, and a website cannot perform as smoothly as it should. It expires as soon as the session is terminated or when you exit this website.</li>
+                <li><strong>Session Cookies</strong> - These are temporary cookies that are erased when the user closes their web browser.</li>
+                <li>
+                    <strong>Functional Cookies</strong> - Functional cookies are essential for providing specific features and functionalities on a website. They allow the website to remember choices you make and provide enhanced, more personal features. For example, Functional cookies remember your login details, language preferences, or region. It enables you to navigate the website and use its features effectively.<br>
+                    These cookies do not track your browsing activity across other websites. They are usually first-party cookies, meaning they are set by the website you are visiting. To provide a seamless and personalized user experience, functional cookies are necessary. Cookies can be controlled by browser settings. However, if you disable functional cookies, it may result in limiting the website's functionality. Functional Cookies can be disabled at your convenience.
+                </li>
+                <li><strong>Performance/Analytical</strong> - Performance cookies collect statistical information about how you use our website. They help us improve how it works and help us identify any issues you may encounter while using our online services. Performance/Analytical Cookies can be disabled at your convenience.</li>
+                <li><strong>Persistent</strong> - Persistent cookies work by tracking your online preferences. If you personalize this website to fit your preferences, persistent cookies will remember and implement those preferences the next time you visit this website, such as storing your login information, language selections, menu preferences and internal bookmarks. Persistent cookies can be disabled at your convenience.</li>
+                <li><strong>Marketing/Tracking</strong> - These cookies are required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes. These cookies can be set through this website by our carefully selected and monitored advertising 3rd parties’ partners. They are likely to be used by those 3rd parties’ partners to build a profile of your interests and show you relevant advertisements on their websites. Marketing/Tracking cookies can be disabled at your convenience.</li>
+            </ol>
+
+            <div class="table-responsive mt-4">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Sr. No.</th>
+                            <th>Cookie Name</th>
+                            <th>Source</th>
+                            <th>Purpose</th>
+                            <th>Expires</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td colspan="5">&lt;JK Maini Group to include list of cookies and timelines&gt;</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h4 class="mt-5 fw-semibold">5. Consent to collecting your browsing experience</h4>
+            <p>The Company shall not use technologies like cookies to monitor user behavior without getting permission first. Our website shall provide a privacy notice and cookie consent banner to users about their tracking practices and shall make it easy for users to opt out if they don’t want to be tracked. The Company shall keep records of users’ consent and explain how we process the data collected during the user’s browsing of our website.</p>
+            <p>You may, though, choose to consent to our processing of any personal data collected during your browsing experience on our website to allow us to produce aggregated statistics.</p>
+            <p>If you enable the Do Not Track option (see below for an explanation) in your web browser, we will respect your choice, and your browsing experience on our website will not be tracked for our aggregated statistics.</p>
+            <p>If you have not enabled the Do Not Track option, we will show you a Cookie consent banner for you to make your choice and install a cookie to keep track of your choice. This cookie expires after &lt;JK Maini Group to define timeline&gt;: then, if your Do Not Track option is not enabled, you will be shown the cookie consent banner again to renew your choice.</p>
+            <p>You will always have an option to modify the cookie preferences by accessing the “Cookie Consent Banner” section on the website whenever you visit the website.</p>
+
+            <h4 class="mt-5 fw-semibold">6. Third party cookies</h4>
+            <p>Third party organizations may also use their own cookies or other technologies to collect information about the content of this website that you have clicked on. This information may be used by them to serve advertisements that they believe are most likely to be of interest to you based on the content you have viewed.</p>
+            <p>We do not have access or control over the cookies placed on this website by third parties, and the use of their cookies is subject to their own privacy policies.</p>
+
+            <h4 class="mt-5 fw-semibold">7. Do we use social networking cookies?</h4>
+            <p>These cookies are used to enable you to share pages and content that you find interesting on this website through third party social networking such as Facebook, Instagram, Twitter, and other websites. We may use the information along with other information we know or infer about you including your preferences to tailor content, services, advertising and offers for you if you have provided your consent for the same.</p>
+            <p>These cookies are used when you share information using a social media sharing button or "like" button on JK Maini Group websites or apps, or when you engage with our content on or through a social media website such as Facebook, Instagram, or Twitter.</p>
+
+            <h4 class="mt-5 fw-semibold">8. Links to other websites</h4>
+            <p>When using this website, you may be directed to other websites. These websites may use their own cookies. We do not have control over the placement of cookies by other websites you visit, even if you are directed to them from this website. If you access those other websites, please read any cookie or privacy statements on those websites if you wish to know what cookies are being used.</p>
+
+            <h4 class="mt-5 fw-semibold">9. How can I control cookies?</h4>
+            <p>You can set or amend your web browser controls to accept or refuse cookies. If you choose to reject cookies, you may still use this website, though your access to some functionality and areas of this website may be restricted.</p>
+
+            <h4 class="mt-5 fw-semibold">10. Cookie control settings in different web browsers</h4>
+            <ul>
+                <li><a target="_blank" rel="noopener noreferrer" href="https://support.microsoft.com/en-us/windows/delete-and-manage-cookies-168dab11-0753-043d-7c16-ede5947fc64d">Cookie settings in Internet Explorer</a></li>
+                <li><a target="_blank" rel="noopener noreferrer" href="https://support.mozilla.org/en-US/kb/cookies-information-websites-store-on-your-computer?redirectslug=Cookies&redirectlocale=en-US">Cookie settings in Firefox</a></li>
+                <li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/chrome/answer/95647?hl=en">Cookie settings in Chrome</a></li>
+                <li><a target="_blank" rel="noopener noreferrer" href="https://support.apple.com/en-us/HT201265">Cookie settings in Safari for iOS</a></li>
+                <li><a target="_blank" rel="noopener noreferrer" href="https://support.apple.com/en-in/guide/safari/sfri11471/mac">Cookie settings in Safari for Mac OS</a></li>
+                <li><a target="_blank" rel="noopener noreferrer" href="https://support.brave.com/hc/en-us/articles/360050634931-How-Do-I-Manage-Cookies-In-Brave">Cookie settings in Brave</a></li>
+            </ul>
+
+            <h4 class="mt-5 fw-semibold">11. Cookies collected in the past</h4>
+            <p>The collection of your personal data from our cookies can be deleted. You can delete existing cookies from your browser. If cookies are deleted, the information collected prior to the preference change may still be used; however, we will stop using the disabled cookie to collect any further information from your user experience.</p>
+
+            <h4 class="mt-5 fw-semibold">12. How often we will update the cookie notice</h4>
+            <p>We reserve the right to make any changes and corrections to this cookie notice to reflect, for example, changes to the cookies we use or for other operational, legal, or regulatory reasons. Please, therefore, revisit this cookie notice regularly to stay informed about our use of cookies and related technologies. The date at the start of this Cookie notice indicates when it was last updated.</p>
+
+            <h4 class="mt-5 fw-semibold">13. Contact us</h4>
+            <p>At the group level, we are located at [Address], and act as the Data Fiduciary of your personal data. If you would like to exercise your Data Principal rights under the DPDPA and applicable laws or have any questions about this cookie notice, you may raise a Data Principal Rights request from here &lt;Data Principal Request Form (JK Maini Group to decide means)&gt; (Reference attached below) or contact us at:</p>
+            <ul class="list-unstyled">
+                <li><strong>JK Maini Group Head Office:</strong> &lt;Address&gt;</li>
+                <li><strong>Email:</strong> ______________________</li>
+                <li><strong>Contact details:</strong> ______________________</li>
+            </ul>
+        </div>
+    </section>
+    
+
+    <div id="popupOverlay" class="popup-overlay">
+        <div class="right-form p-4">
+            <span class="close-btn" onclick="closePopup()">&times;</span>
+            <div>
+                <h2>Get in Touch</h2>
+                <p>Tell us what you're building — we'll show you how to get there, faster and smarter.
+                    Response guaranteed within 24 hours.</p>
+            </div>
+            <form action="" class="mt-4" id="contact-form">
+                <div class="form-group d-sm-flex gap-3 ">
+                    <input class="my-3" type="text" required placeholder="First Name" id="FirstName">
+                    <input class="my-3" type="text" required placeholder="Last Name" id="LastName">
+                </div>
+                <div class="form-group d-sm-flex gap-3 ">
+                    <input class="my-3" type="text" required placeholder="Company" id="Company">
+                    <input class="my-3" type="text" required  placeholder="Email Address" id="EmailAddress">
+                </div>
+                <div class="form-group d-sm-flex gap-3 ">
+                    <input class="my-3" type="text" required placeholder="Phone No." id="PhoneNo">
+                    <select class="my-3 form-select" required id="Industry">
+                        <option value="" disabled selected>Select Industry</option>
+                        <option value="Automotive">Automotive</option>
+                        <option value="Aerospace">Aerospace</option>
+                        <option value="Medical Devices">Medical Devices</option>
+                        <option value="General Engineering">General Engineering</option>
+                        <option value="General Engineering">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea name="" placeholder="I want to know more about" id="Inquiry"></textarea>
+
+                </div>
+                <div class="d-flex gap-3 align-items-start">
+                    <input required type="checkbox" name="" id="T&C" class="w-auto mt-2">
+                    <label class="w-auto" for="T&C">
+                        I have read and understood the <a href="privacy-policy.html">Privacy Notice</a> and consent to the processing of my personal data for responding to my enquiry as described in the said Notice.
+                    </label>
+                </div>
+                <button href="#" class="button mt-4" id="submit">
+                    <span class="button__icon-wrapper">
+                        <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="button__icon-svg"
+                            width="10">
+                            <path
+                                d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z"
+                                fill="currentColor"></path>
+                        </svg>
+
+                        <svg viewBox="0 0 14 15" fill="none" width="10" xmlns="http://www.w3.org/2000/svg"
+                            class="button__icon-svg button__icon-svg--copy">
+                            <path
+                                d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </span>
+                    Submit
+                </button>
+                <div id="message" class="message"></div>
+                <div id="error" class="error"></div>
+            </form>
+        </div>
+    </div>
+
+    
+
+    <button class="back-to-top" id="backToTopBtn" title="Back to top" type="button">
+        <svg class="svgIcon" viewBox="0 0 384 512">
+            <path
+                d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z">
+            </path>
+        </svg>
+    </button>
+
+    <section class="contact-footer">
+    
+        <div class="line"></div>
+        <div class="container py-4">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="contact-box text-center p-4">
+                        <lord-icon src="https://cdn.lordicon.com/bpmglzll.json" trigger="loop" colors="primary:#ffffff"
+                            style="width:50px;height:50px">
+                        </lord-icon>
+                        <h3>Our Offices</h3>
+                        <p>View our locations and find contact details to our nearest office.</p>
+                        <a href="contact.html#office-locations">Explore Our Locations</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="contact-box text-center p-4">
+                        <lord-icon src="https://cdn.lordicon.com/vxzzdaaj.json" trigger="loop"
+                            colors="primary:#ffffff,secondary:#ebe6ef,tertiary:#e83a30,quaternary:#ffffff"
+                            style="width:50px;height:50px">
+                        </lord-icon>
+                        <h3>Drop us a Line</h3>
+                        <p>You can contact us by filling in this form any time you need professional support.</p>
+                        <a onclick="openPopup()" href="javascript:void(0)">Fill Our Form</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="contact-box text-center p-4">
+                        <lord-icon src="https://cdn.lordicon.com/abhwievu.json" trigger="loop"
+                            colors="primary:#ffffff,secondary:#ffffff,tertiary:#ffffff,quaternary:#ebe6ef"
+                            style="width:50px;height:50px">
+                        </lord-icon>
+                        <h3>Support</h3>
+                        <p>Connect with us and know more about our products. Call our support executive.</p>
+                        <a href="tel:+912261527000">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+    
+    <footer class="pt-5 main-footer">
+        <div class="container">
+            <div class="row">
+                <!-- Company Info Column -->
+                <div class="col-md-4 mb-4">
+                    <a href="index.html"><img style="width: 220px;" class="img-fluid"
+                            src="./assets/images/jk-maini-logo.svg" alt="JK Maini Precision Technology Logo"></a>
+
+                    <p class="mb-1">
+
+                        <strong>CIN :</strong> U25933MH2024PLC417852
+                    </p>
+                    <p class="mb-1">
+                        <strong>Email :</strong>
+                        <a href="mailto:info.jkmaini@raymond.in"
+                            class="text-decoration-none text-dark">info.jkmaini@raymond.in</a>
+                    </p>
+                    <p class="mb-1">
+                        <strong>Address :</strong>
+                        C/O Raymond Ltd, Jekegram Pokharan Road No. 1, Jekegram, Thane, Maharashtra, India, 400606
+                    </p>
+                    <p class="mb-1">
+                        <strong>Phone :</strong>
+                        <a href="tel:++912261527000" class="text-decoration-none text-dark">+912261527000</a>
+                    </p>
+
+                </div>
+
+                <!-- Quick Links Column -->
+                <div class="col-md-4 mb-4 quick-links">
+                    <h5 class="mb-3 section-title">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="about.html" class="text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="https://jkmaini.com" class="text-decoration-none">JK Maini Group</a>
+                        </li>
+                        <li class="mb-2"><a target="_blank" href="https://auto.jkmaini.com"
+                                class="text-decoration-none">JK Maini Precision Technology Ltd. (JKMPTL)</a></li>
+                        <li class="mb-2"><a target="_blank" href="https://jksuperdrive.com/"
+                                class="text-decoration-none">JK Files and Engineering Ltd. (JK Superdrive)</a></li>
+                        <li class="mb-2"><a target="_blank" href="https://aero.jkmaini.com"
+                                class="text-decoration-none">JK Maini Global Aerospace Ltd. (JKMGAL)</a></li>
+
+                    </ul>
+                </div>
+
+                <!-- Contact Info Column -->
+                <div class="col-md-2 mb-4">
+                    <h5 class="mb-3 section-title">Company</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a class="text-decoration-none text-black" href="privacy-policy.html">Privacy
+                                Notice</a></li>
+
+                        <li class="mb-2"><a class="text-decoration-none text-black" href="cookie-policy.html"
+                                data-translate="terms_of_use">Cookie Policy</a></li>
+                                
+                        <li class="mb-2"><a class="text-decoration-none text-black" href="terms-of-use.html">Terms of
+                                Use</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter Column -->
+                <div class="col-md-2 mb-5">
+                    <div class="social-links">
+                        <h5 class="mb-3 section-title">Follow us</h5>
+
+                        <div class="social-login-icons mt-0">
+                            <a target="_blank" href="https://www.linkedin.com/company/ring-plus-aqua-ltd./" class="linkedin-icon" style="text-decoration: none;">
+                                <h6>JKMPTL</h6>
+                                <div class="socialcontainer">
+                                    <div class="icon social-icon-4-4">
+                                        <svg fill="white" viewBox="0 0 448 512" height="1.6em">
+                                            <path
+                                                d="M100.28 448H7.4V148.9h92.88zm-46.44-340.7C24.09 107.3 0 83.2 0 53.6A53.6 53.6 0 0 1 53.6 0c29.6 0 53.7 24.09 53.7 53.6 0 29.6-24.1 53.7-53.7 53.7zM447.8 448h-92.4V302.4c0-34.7-12.4-58.4-43.3-58.4-23.6 0-37.6 15.9-43.8 31.3-2.3 5.6-2.8 13.4-2.8 21.2V448h-92.5s1.2-242.1 0-267.1h92.5v37.9c12.3-19 34.3-46.1 83.5-46.1 60.9 0 106.6 39.8 106.6 125.4V448z" />
+                                        </svg>
+                                    </div>
+                                    <div class="social-icon-4">
+                                        <svg fill="white" viewBox="0 0 448 512" height="1.6em">
+                                            <path
+                                                d="M100.28 448H7.4V148.9h92.88zm-46.44-340.7C24.09 107.3 0 83.2 0 53.6A53.6 53.6 0 0 1 53.6 0c29.6 0 53.7 24.09 53.7 53.6 0 29.6-24.1 53.7-53.7 53.7zM447.8 448h-92.4V302.4c0-34.7-12.4-58.4-43.3-58.4-23.6 0-37.6 15.9-43.8 31.3-2.3 5.6-2.8 13.4-2.8 21.2V448h-92.5s1.2-242.1 0-267.1h92.5v37.9c12.3-19 34.3-46.1 83.5-46.1 60.9 0 106.6 39.8 106.6 125.4V448z" />
+                                        </svg>
+                                    </div>
+                                </div>
+
+                            </a>
+                            <a target="_blank" href="https://www.linkedin.com/company/mainiprecisionproducts/" class="linkedin-icon" style="text-decoration: none;">
+                                <h6>JKMGAL</h6>
+                                <div class="socialcontainer">
+                                    <div class="icon social-icon-4-4">
+                                        <svg fill="white" viewBox="0 0 448 512" height="1.6em">
+                                            <path
+                                                d="M100.28 448H7.4V148.9h92.88zm-46.44-340.7C24.09 107.3 0 83.2 0 53.6A53.6 53.6 0 0 1 53.6 0c29.6 0 53.7 24.09 53.7 53.6 0 29.6-24.1 53.7-53.7 53.7zM447.8 448h-92.4V302.4c0-34.7-12.4-58.4-43.3-58.4-23.6 0-37.6 15.9-43.8 31.3-2.3 5.6-2.8 13.4-2.8 21.2V448h-92.5s1.2-242.1 0-267.1h92.5v37.9c12.3-19 34.3-46.1 83.5-46.1 60.9 0 106.6 39.8 106.6 125.4V448z" />
+                                        </svg>
+                                    </div>
+                                    <div class="social-icon-4">
+                                        <svg fill="white" viewBox="0 0 448 512" height="1.6em">
+                                            <path
+                                                d="M100.28 448H7.4V148.9h92.88zm-46.44-340.7C24.09 107.3 0 83.2 0 53.6A53.6 53.6 0 0 1 53.6 0c29.6 0 53.7 24.09 53.7 53.6 0 29.6-24.1 53.7-53.7 53.7zM447.8 448h-92.4V302.4c0-34.7-12.4-58.4-43.3-58.4-23.6 0-37.6 15.9-43.8 31.3-2.3 5.6-2.8 13.4-2.8 21.2V448h-92.5s1.2-242.1 0-267.1h92.5v37.9c12.3-19 34.3-46.1 83.5-46.1 60.9 0 106.6 39.8 106.6 125.4V448z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                
+                            </a>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright py-2">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <p class="m-0">© 2025 JK Maini Group. All rights
+                            reserved.</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cursor"></div>
+
+        <script>
+            const cursor = document.getElementById("cursor");
+            const cursorBorder = document.getElementById("cursor-border");
+        
+            let cursorPos = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
+            let cursorBorderPos = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
+        
+            window.addEventListener("mousemove", (e) => {
+                cursorPos.x = e.clientX;
+                cursorPos.y = e.clientY;
+        
+                // Center align
+                cursor.style.transform = `translate(${e.clientX}px, ${e.clientY}px) translate(-50%, -50%)`;
+            });
+        
+            function animateCursor() {
+                const ease = 8;
+                cursorBorderPos.x += (cursorPos.x - cursorBorderPos.x) / ease;
+                cursorBorderPos.y += (cursorPos.y - cursorBorderPos.y) / ease;
+        
+                cursorBorder.style.transform = `translate(${cursorBorderPos.x}px, ${cursorBorderPos.y}px) translate(-50%, -50%)`;
+        
+                requestAnimationFrame(animateCursor);
+            }
+        
+            animateCursor();
+        
+        </script>
+    
+
+
+    
+
+    <script>
+        const popup = document.getElementById("imagePopup");
+        const popupImg = document.getElementById("popupImg");
+        const images = document.querySelectorAll(".popup-image");
+        const closeBtn = document.querySelector(".close-popup");
+
+        images.forEach(img => {
+            img.addEventListener("click", () => {
+                popupImg.src = img.src;
+                popup.style.display = "flex";
+            });
+        });
+
+        closeBtn.addEventListener("click", () => {
+            popup.style.display = "none";
+        });
+
+        // Close when clicking outside the image
+        popup.addEventListener("click", e => {
+            if (e.target === popup) {
+                popup.style.display = "none";
+            }
+        });
+    </script>
+
+
+
+<script src="https://cdn.lordicon.com/lordicon.js"></script>
+<!-- Bootstrap Bundle with Popper -->
+<script src="https://unpkg.com/split-type"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollToPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+    <!-- Initialize Swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>AOS.init({ duration: 1000 });</script>
+
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://unpkg.com/lenis@1.3.7/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"
+        integrity="sha512-b+nQTCdtTBIRIbraqNEwsjB6UvL3UEMkXnhzd8awtCYh0Kcsjl9uEgwVFVbhoj3uu1DO1ZMacNvLoyJJiNfcvg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        var swiper = new Swiper(".test-swiper", {
+            loop: true,
+            autoplay: {
+                delay: 4000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                dynamicBullets: true,
+            },
+        });
+
+        var swiper2 = new Swiper(".plant-swiper", {
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            loop: true,
+            autoplay: {
+                delay: 50000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                dynamicBullets: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+
+        });
+
+    </script>
+
+</body>
+
+</html>
